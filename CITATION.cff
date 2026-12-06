@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: How Many Portfolios Reveal a Jump Structure? Identification of Atomic Lévy Measures from Finitely Many Portfolio Laws"
+authors:
+  - family-names: Rahaman
+    given-names: Asifur
+    orcid: "https://orcid.org/0009-0005-0653-7970"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/asif1424/portfolios-reveal"
+keywords:
+  - Lévy measure
+  - infinitely divisible distribution
+  - identification
+  - partial identification
+  - discrete tomography
+  - co-jumps
+  - portfolio returns
+preferred-citation:
+  type: article
+  title: "How Many Portfolios Reveal a Jump Structure? Identification of Atomic Lévy Measures from Finitely Many Portfolio Laws"
+  authors:
+    - family-names: Rahaman
+      given-names: Asifur
+      orcid: "https://orcid.org/0009-0005-0653-7970"
+  year: 2026

@@ -1,0 +1,26 @@
+[   0.4s] A  Levy worst-case sharpness (24 cases)
+[   0.4s] B  finite + restricted-Levy sharpness (24 cases)
+[   0.7s] C  design confounds, plain and translated (60 sets)
+[   0.8s] D  d directions never suffice generically (80 cases)
+[   4.2s] E  generic recovery, d+1 directions (120 cases)
+[   4.9s] F  exact support recovery at m_wc (400 trials)
+[   9.2s] G  restricted threshold N(d-1)+1, exhaustive plane search
+[   9.3s] H1 hexagon: |C|=6, identified set not a point; 4th direction certifies
+[  17.0s] H2 verdict independent of intensities (112 support/W pairs x 3 weights)
+[  17.0s] I  equal-intensity swap confound within A_N at m = d (80 cases)
+[  22.5s] J  min-intensity LP recovery at N(d-1)+1 (300 trials, 74 with spurious candidates)
+[  22.5s] J' hexagon: LP selects nu, not the 3-atom confound
+PASS A  Levy worst-case sharpness (24 cases)
+PASS B  finite + restricted-Levy sharpness (24 cases)
+PASS C  design confounds, plain and translated (60 sets)
+PASS D  d directions never suffice generically (80 cases)
+PASS E  generic recovery, d+1 directions (120 cases)
+PASS F  exact support recovery at m_wc (400 trials)
+PASS G  restricted threshold N(d-1)+1, exhaustive plane search
+PASS H1 hexagon: |C|=6, identified set not a point; 4th direction certifies
+PASS H2 verdict independent of intensities (112 support/W pairs x 3 weights)
+PASS I  equal-intensity swap confound within A_N at m = d (80 cases)
+PASS J  min-intensity LP recovery at N(d-1)+1 (300 trials, 74 with spurious candidates)
+PASS J' hexagon: LP selects nu, not the 3-atom confound
+PASS K  d generic directions within A_N: distinct intensities identified, equal not (45 configs)
+ALL PASSED
